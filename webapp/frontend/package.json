@@ -20,7 +20,7 @@
     "react-dom": "^18.2.0",
     "react-router-dom": "^7.18.3",
     "recharts": "^2.10.3",
-    "tailwind-merge": "^2.2.0",
+    "tailwind-merge": "^3.7.3",
     "zustand": "^4.4.7"
   },
   "devDependencies": {
