@@ -2,7 +2,7 @@
 
 # AWS SDK
 boto3>=1.42.19
-botocore>=1.42.19
+botocore>=1.44.23
 
 # Data processing
 pandas>=2.3.3
